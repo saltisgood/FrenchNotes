@@ -6,16 +6,21 @@
 | claqué | claqué | claquée | claqués | claquées | (slang) exhausted |  | [Link](<https://en.wiktionary.org/wiki/claqué#French>) |
 | crevé | crevé | crevée | crevés | crevées | (slang) exhausted |  | [Link](<https://en.wiktionary.org/wiki/crevé#French>) |
 | crispé | crispé | crispée | crispés | crispées | tense/ edgy/ nervous |  | [Link](<https://en.wiktionary.org/wiki/crispé#French>) |
+| indolent | indolent | indolente | indolents | indolentes | indolent (habitually lazy) |  | [Link](<https://en.wiktionary.org/wiki/indolent#French>) |
+| névrosé | névrosé | névrosée | névrosés | névrosées | neurotic |  | [Link](<https://en.wiktionary.org/wiki/névrosé#French>) |
 | nickel | nickel |  |  |  | (slang) perfect/ bang on |  | [Link](<https://en.wiktionary.org/wiki/nickel#French>) |
 | piégeux | piégeux | piégeuse | piégeux | piégeuses | tricky, dangerous |  | [Link](<https://en.wiktionary.org/wiki/piégeux#French>) |
 | redoutable | redoutable |  | redoutable |  | formidable |  | [Link](<https://en.wiktionary.org/wiki/redoutable#French>) |
 | réglementaire | réglementaire |  | réglementaires |  | regulatory (e.g. regulation time in sport) |  | [Link](<https://en.wiktionary.org/wiki/réglementaire#French>) |
 | relou | relou | reloue | relous | reloues | irritating/ frustrating |  | [Link](<https://en.wiktionary.org/wiki/relou#French>) |
+| sommaire | sommaire |  | sommaires |  | succinct/ short |  | [Link](<https://en.wiktionary.org/wiki/sommaire#French>) |
 ## Adverbs
 | Word | Adverb | Basic meanings of word | Example sentences | Wiktionary |
 | --- | --- | --- | --- | --- |
 | de justesse | de justesse | narrowly, only just |  | [Link](<https://en.wiktionary.org/wiki/de justesse#French>) |
+| étroitement | étroitement | narrowly |  | [Link](<https://en.wiktionary.org/wiki/étroitement#French>) |
 | ex aequo | ex aequo | (sports) equal/ draw |  | [Link](<https://en.wiktionary.org/wiki/ex aequo#French>) |
+| habilement | habilement | skilfully |  | [Link](<https://en.wiktionary.org/wiki/habilement#French>) |
 ## Misc
 | Word | Adverb | Basic meanings of word | Example sentences | Wiktionary |
 | --- | --- | --- | --- | --- |
@@ -28,6 +33,7 @@
 | avoir la flemme | avoir la flemme | (slang) Can't be bothered |  | [Link](<https://en.wiktionary.org/wiki/avoir la flemme#French>) |
 | avoir la pêche | avoir la pêche | (slang) to be full of energy |  | [Link](<https://en.wiktionary.org/wiki/avoir la pêche#French>) |
 | avoir le seum | avoir le seum | (slang) to be gutted/ bitter |  | [Link](<https://en.wiktionary.org/wiki/avoir le seum#French>) |
+| avoir les boules | avoir les boules | to be pissed off |  | [Link](<https://en.wiktionary.org/wiki/avoir les boules#French>) |
 | avoir les dents longues | avoir les dents longues | to be ambitious |  | [Link](<https://en.wiktionary.org/wiki/avoir les dents longues#French>) |
 | avoir un chat dans la gorge | avoir un chat dans la gorge | to have a frog in the throat |  | [Link](<https://en.wiktionary.org/wiki/avoir un chat dans la gorge#French>) |
 | avoir un coup de barre | avoir un coup de barre | to hit a wall |  | [Link](<https://en.wiktionary.org/wiki/avoir un coup de barre#French>) |
@@ -40,6 +46,8 @@
 | ça ne mange pas de pain | ça ne mange pas de pain | It costs nothing / it's harmless |  | [Link](<https://en.wiktionary.org/wiki/ça ne mange pas de pain#French>) |
 | carrément | carrément | (slang) a lot. Also can be a response to say yes |  | [Link](<https://en.wiktionary.org/wiki/carrément#French>) |
 | casser les pieds à quelqu'un | casser les pieds à quelqu'un | to get on someone's nervves |  | [Link](<https://en.wiktionary.org/wiki/casser les pieds à quelqu'un#French>) |
+| un cercle vertueux | un cercle vertueux | virtuous circle |  | [Link](<https://en.wiktionary.org/wiki/un cercle vertueux#French>) |
+| un cercle vicieux | un cercle vicieux | vicious circle |  | [Link](<https://en.wiktionary.org/wiki/un cercle vicieux#French>) |
 | c'est abusé | c'est abusé | (slang) It's too much |  | [Link](<https://en.wiktionary.org/wiki/c'est abusé#French>) |
 | c'est carré | c'est carré | (slang) spot on |  | [Link](<https://en.wiktionary.org/wiki/c'est carré#French>) |
 | c'est chaud | c'est chaud | (slang) it's tricky/ intense |  | [Link](<https://en.wiktionary.org/wiki/c'est chaud#French>) |
@@ -67,6 +75,7 @@
 | il fait bon | il fait bon | the weather is nice |  | [Link](<https://en.wiktionary.org/wiki/il fait bon#French>) |
 | il ya de l'eau dans le gaz | il ya de l'eau dans le gaz | There's trouble brewing |  | [Link](<https://en.wiktionary.org/wiki/il ya de l'eau dans le gaz#French>) |
 | lâcher l'affaire | lâcher l'affaire | to give up |  | [Link](<https://en.wiktionary.org/wiki/lâcher l'affaire#French>) |
+| laisser de côté | laisser de côté | to set/put aside |  | [Link](<https://en.wiktionary.org/wiki/laisser de côté#French>) |
 | le tacle glissé | le tacle glissé | sliding tackle |  | [Link](<https://en.wiktionary.org/wiki/le tacle glissé#French>) |
 | les doigts dans le nez | les doigts dans le nez | easy peasy |  | [Link](<https://en.wiktionary.org/wiki/les doigts dans le nez#French>) |
 | lever le pied | lever le pied | (motorsport) to ease off |  | [Link](<https://en.wiktionary.org/wiki/lever le pied#French>) |
@@ -91,6 +100,7 @@
 | se faire porter pâle | se faire porter pâle | to chuck a sickie |  | [Link](<https://en.wiktionary.org/wiki/se faire porter pâle#French>) |
 | se jeter à l'eau | se jeter à l'eau | to take the plunge |  | [Link](<https://en.wiktionary.org/wiki/se jeter à l'eau#French>) |
 | servez-vous | servez-vous | Help yourself (at dining table) |  | [Link](<https://en.wiktionary.org/wiki/servez-vous#French>) |
+| sortir du lot | sortir du lot | to stand out from the crowd |  | [Link](<https://en.wiktionary.org/wiki/sortir du lot#French>) |
 | tomber dans les pommes | tomber dans les pommes | to pass out |  | [Link](<https://en.wiktionary.org/wiki/tomber dans les pommes#French>) |
 | tu reprendras bien un peu de ...? | tu reprendras bien un peu de ...? | Will you have some more...? (polite) |  | [Link](<https://en.wiktionary.org/wiki/tu reprendras bien un peu de ...?#French>) |
 | tu veux ma photo | tu veux ma photo | Want a photo? (you're staring) |  | [Link](<https://en.wiktionary.org/wiki/tu veux ma photo#French>) |
@@ -163,16 +173,19 @@
 | aplatir | aplatir | aplati | aplatissant | to score a try |  | [Link](<https://en.wiktionary.org/wiki/aplatir#French>) |
 | avérer | avérer | avéré | avérant | (transitive) to reveal, (reflexive) to prove to be/ transpire |  | [Link](<https://en.wiktionary.org/wiki/avérer#French>) |
 | barrer | barrer | barré | barrant | (slang) (reflexive) to leave |  | [Link](<https://en.wiktionary.org/wiki/barrer#French>) |
+| bâtir | bâtir | bâti | bâtissant | to build/ construct |  | [Link](<https://en.wiktionary.org/wiki/bâtir#French>) |
 | bloquer | bloquer | bloqué | bloquant | to block/ obstruct/ impede |  | [Link](<https://en.wiktionary.org/wiki/bloquer#French>) |
 | bosser | bosser | bossé | bossant | (slang) to work |  | [Link](<https://en.wiktionary.org/wiki/bosser#French>) |
 | bouquiner | bouquiner | bouquiné | bouquinant | to read constantly |  | [Link](<https://en.wiktionary.org/wiki/bouquiner#French>) |
 | caler | caler | calé | calant | to stall a car |  | [Link](<https://en.wiktionary.org/wiki/caler#French>) |
 | chausser | chausser | chaussé | chaussant | to shoe, to put on footwear |  | [Link](<https://en.wiktionary.org/wiki/chausser#French>) |
+| concevoir | concevoir | conçu | concevant | to conceive (an idea), to design |  | [Link](<https://en.wiktionary.org/wiki/concevoir#French>) |
 | contourner | contourner | contourné | contournant | to circumvent/ bypass |  | [Link](<https://en.wiktionary.org/wiki/contourner#French>) |
 | déraper | déraper | dérapé | dérapant | to skid/ slide |  | [Link](<https://en.wiktionary.org/wiki/déraper#French>) |
 | détremper | détremper | détrempé | détrempant | to soak |  | [Link](<https://en.wiktionary.org/wiki/détremper#French>) |
 | diversifier | diversifier | diversifié | diversifiant | to diversify |  | [Link](<https://en.wiktionary.org/wiki/diversifier#French>) |
 | doubler | doubler | doublé | doublant | To overtake, to double |  | [Link](<https://en.wiktionary.org/wiki/doubler#French>) |
+| égorger | égorger | égorgé | égorgeant | to slit the throat of |  | [Link](<https://en.wiktionary.org/wiki/égorger#French>) |
 | emparer | emparer | emparé | emparant | (reflexive) to seize/ get hold of (+ de) |  | [Link](<https://en.wiktionary.org/wiki/emparer#French>) |
 | enliser | enliser | enlisé | enlisant | to get something stuck in mud/ sand |  | [Link](<https://en.wiktionary.org/wiki/enliser#French>) |
 | épargner | épargner | épargné | épargnant | to save (time/ money) |  | [Link](<https://en.wiktionary.org/wiki/épargner#French>) |
@@ -183,6 +196,7 @@
 | marquer | marquer | marqué | marquant | to mark, (sports) to score |  | [Link](<https://en.wiktionary.org/wiki/marquer#French>) |
 | mater | mater | maté | matant | (slang) to watch/ ogle |  | [Link](<https://en.wiktionary.org/wiki/mater#French>) |
 | miser | miser | misé | misant | to place a bet |  | [Link](<https://en.wiktionary.org/wiki/miser#French>) |
+| parvenir | parvenir | parvenu | parvenant | to succeed (à + infinitif), to reach (à) |  | [Link](<https://en.wiktionary.org/wiki/parvenir#French>) |
 | patiner | patiner | patiné | patinant | to ice skate, (motorsport) to spin wheels without going anywhere |  | [Link](<https://en.wiktionary.org/wiki/patiner#French>) |
 | piquer | piquer | piqué | piquant | (slang) to steal |  | [Link](<https://en.wiktionary.org/wiki/piquer#French>) |
 | planter | planter | planté | plantant | to plant, to drive in (a nail), (reflexive, slang) to fail |  | [Link](<https://en.wiktionary.org/wiki/planter#French>) |

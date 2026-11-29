@@ -33,3 +33,4 @@
 | il est possible | Yes |
 | il se peut | Yes |
 | il vaut mieux | Yes |
+| le fait que | Yes |

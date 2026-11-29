@@ -6,13 +6,18 @@ adj-chelou|Adjective: (slang) weird|chelou|chelou|cheloue|chelous|cheloues||||||
 adj-claqué|Adjective: (slang) exhausted|claqué|claqué|claquée|claqués|claquées||||||
 adj-crevé|Adjective: (slang) exhausted|crevé|crevé|crevée|crevés|crevées||||||
 adj-crispé|Adjective: tense/ edgy/ nervous|crispé|crispé|crispée|crispés|crispées||||||
+adj-indolent|Adjective: indolent (habitually lazy)|indolent|indolent|indolente|indolents|indolentes||||||
 adj-nickel|Adjective: (slang) perfect/ bang on|nickel|nickel|||||||||
+adj-névrosé|Adjective: neurotic|névrosé|névrosé|névrosée|névrosés|névrosées||||||
 adj-piégeux|Adjective: tricky, dangerous|piégeux|piégeux|piégeuse|piégeux|piégeuses||||||
 adj-redoutable|Adjective: formidable|redoutable|redoutable||redoutable|||||||
 adj-relou|Adjective: irritating/ frustrating|relou|relou|reloue|relous|reloues||||||
 adj-réglementaire|Adjective: regulatory (e.g. regulation time in sport)|réglementaire|réglementaire||réglementaires|||||||
+adj-sommaire|Adjective: succinct/ short|sommaire|sommaire||sommaires|||||||
 adv-de justesse|Adverb: narrowly, only just|de justesse|||||de justesse|||||
 adv-ex aequo|Adverb: (sports) equal/ draw|ex aequo|||||ex aequo|||||
+adv-habilement|Adverb: skilfully|habilement|||||habilement|||||
+adv-étroitement|Adverb: narrowly|étroitement|||||étroitement|||||
 misc-appuyer sur le champignon|to hit the gas|appuyer sur le champignon|||||appuyer sur le champignon|||||
 misc-avoir du pain sur la planche|to have a lot of work ahead|avoir du pain sur la planche|||||avoir du pain sur la planche|||||
 misc-avoir la dalle|(slang) to be starving|avoir la dalle|||||avoir la dalle|||||
@@ -20,6 +25,7 @@ misc-avoir la flemme|(slang) Can't be bothered|avoir la flemme|||||avoir la flem
 misc-avoir la pêche|(slang) to be full of energy|avoir la pêche|||||avoir la pêche|||||
 misc-avoir le cafard|to feel down|avoir le cafard|||||avoir le cafard|||||
 misc-avoir le seum|(slang) to be gutted/ bitter|avoir le seum|||||avoir le seum|||||
+misc-avoir les boules|to be pissed off|avoir les boules|||||avoir les boules|||||
 misc-avoir les dents longues|to be ambitious|avoir les dents longues|||||avoir les dents longues|||||
 misc-avoir un chat dans la gorge|to have a frog in the throat|avoir un chat dans la gorge|||||avoir un chat dans la gorge|||||
 misc-avoir un coup de barre|to hit a wall|avoir un coup de barre|||||avoir un coup de barre|||||
@@ -45,6 +51,7 @@ misc-frimer|(slang) to show off|frimer|||||frimer|||||
 misc-garder la tête froide|keep a cool head|garder la tête froide|||||garder la tête froide|||||
 misc-il fait bon|the weather is nice|il fait bon|||||il fait bon|||||
 misc-il ya de l'eau dans le gaz|There's trouble brewing|il ya de l'eau dans le gaz|||||il ya de l'eau dans le gaz|||||
+misc-laisser de côté|to set/put aside|laisser de côté|||||laisser de côté|||||
 misc-le fond indiciel|ETF|le fond indiciel|||||le fond indiciel|||||
 misc-le tacle glissé|sliding tackle|le tacle glissé|||||le tacle glissé|||||
 misc-les doigts dans le nez|easy peasy|les doigts dans le nez|||||les doigts dans le nez|||||
@@ -70,9 +77,12 @@ misc-se faire porter pâle|to chuck a sickie|se faire porter pâle|||||se faire 
 misc-se jeter à l'eau|to take the plunge|se jeter à l'eau|||||se jeter à l'eau|||||
 misc-se la couler douce|(slang) to take it easy|se la couler douce|||||se la couler douce|||||
 misc-servez-vous|Help yourself (at dining table)|servez-vous|||||servez-vous|||||
+misc-sortir du lot|to stand out from the crowd|sortir du lot|||||sortir du lot|||||
 misc-tomber dans les pommes|to pass out|tomber dans les pommes|||||tomber dans les pommes|||||
 misc-tu reprendras bien un peu de ...?|Will you have some more...? (polite)|tu reprendras bien un peu de ...?|||||tu reprendras bien un peu de ...?|||||
 misc-tu veux ma photo|Want a photo? (you're staring)|tu veux ma photo|||||tu veux ma photo|||||
+misc-un cercle vertueux|virtuous circle|un cercle vertueux|||||un cercle vertueux|||||
+misc-un cercle vicieux|vicious circle|un cercle vicieux|||||un cercle vicieux|||||
 misc-à fond la caisse|flat out|à fond la caisse|||||à fond la caisse|||||
 misc-à la loyale|fair and square|à la loyale|||||à la loyale|||||
 misc-ça craint|(slang) it sucks|ça craint|||||ça craint|||||
@@ -154,8 +164,10 @@ verb-barrer|Verb: (slang) (reflexive) to leave|barrer||||||barrer|barré|barrant
 verb-bloquer|Verb: to block/ obstruct/ impede|bloquer||||||bloquer|bloqué|bloquant||
 verb-bosser|Verb: (slang) to work|bosser||||||bosser|bossé|bossant||
 verb-bouquiner|Verb: to read constantly|bouquiner||||||bouquiner|bouquiné|bouquinant||
+verb-bâtir|Verb: to build/ construct|bâtir||||||bâtir|bâti|bâtissant||
 verb-caler|Verb: to stall a car|caler||||||caler|calé|calant||
 verb-chausser|Verb: to shoe, to put on footwear|chausser||||||chausser|chaussé|chaussant||
+verb-concevoir|Verb: to conceive (an idea), to design|concevoir||||||concevoir|conçu|concevant||
 verb-contourner|Verb: to circumvent/ bypass|contourner||||||contourner|contourné|contournant||
 verb-diversifier|Verb: to diversify|diversifier||||||diversifier|diversifié|diversifiant||
 verb-doubler|Verb: To overtake, to double|doubler||||||doubler|doublé|doublant||
@@ -170,6 +182,7 @@ verb-kiffer|Verb: (slang) to love/ really enjoy|kiffer||||||kiffer|kiffé|kiffan
 verb-marquer|Verb: to mark, (sports) to score|marquer||||||marquer|marqué|marquant||
 verb-mater|Verb: (slang) to watch/ ogle|mater||||||mater|maté|matant||
 verb-miser|Verb: to place a bet|miser||||||miser|misé|misant||
+verb-parvenir|Verb: to succeed (à + infinitif), to reach (à)|parvenir||||||parvenir|parvenu|parvenant||
 verb-patiner|Verb: to ice skate, (motorsport) to spin wheels without going anywhere|patiner||||||patiner|patiné|patinant||
 verb-piquer|Verb: (slang) to steal|piquer||||||piquer|piqué|piquant||
 verb-planter|Verb: to plant, to drive in (a nail), (reflexive, slang) to fail|planter||||||planter|planté|plantant||
@@ -179,4 +192,5 @@ verb-qualifier|Verb: (reflexive) (sports) to qualify|qualifier||||||qualifier|qu
 verb-stocker|Verb: to store/ stock up|stocker||||||stocker|stocké|stockant||
 verb-tchatcher|Verb: (slang) to chat|tchatcher||||||tchatcher|tchatché|tchatchant||
 verb-tricher|Verb: to cheat|tricher||||||tricher|triché|trichant||
+verb-égorger|Verb: to slit the throat of|égorger||||||égorger|égorgé|égorgeant||
 verb-épargner|Verb: to save (time/ money)|épargner||||||épargner|épargné|épargnant||
