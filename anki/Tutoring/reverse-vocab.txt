@@ -6,6 +6,7 @@ adj-chelou|Adjective: (slang) weird|chelou|chelou|cheloue|chelous|cheloues||||||
 adj-claqué|Adjective: (slang) exhausted|claqué|claqué|claquée|claqués|claquées||||||
 adj-crevé|Adjective: (slang) exhausted|crevé|crevé|crevée|crevés|crevées||||||
 adj-crispé|Adjective: tense/ edgy/ nervous|crispé|crispé|crispée|crispés|crispées||||||
+adj-exigeant|Adjective: demanding/ exacting/ strict|exigeant|exigeant|exigeante|exigeants|exigeantes||||||
 adj-indolent|Adjective: indolent (habitually lazy)|indolent|indolent|indolente|indolents|indolentes||||||
 adj-nickel|Adjective: (slang) perfect/ bang on|nickel|nickel|||||||||
 adj-névrosé|Adjective: neurotic|névrosé|névrosé|névrosée|névrosés|névrosées||||||
@@ -27,6 +28,7 @@ misc-avoir le cafard|to feel down|avoir le cafard|||||avoir le cafard|||||
 misc-avoir le seum|(slang) to be gutted/ bitter|avoir le seum|||||avoir le seum|||||
 misc-avoir les boules|to be pissed off|avoir les boules|||||avoir les boules|||||
 misc-avoir les dents longues|to be ambitious|avoir les dents longues|||||avoir les dents longues|||||
+misc-avoir plus d'un tour dans son sac|Have another trick up the sleeve|avoir plus d'un tour dans son sac|||||avoir plus d'un tour dans son sac|||||
 misc-avoir un chat dans la gorge|to have a frog in the throat|avoir un chat dans la gorge|||||avoir un chat dans la gorge|||||
 misc-avoir un coup de barre|to hit a wall|avoir un coup de barre|||||avoir un coup de barre|||||
 misc-avoir une longueur d'avance|to have an edge/ advantage|avoir une longueur d'avance|||||avoir une longueur d'avance|||||
@@ -51,10 +53,13 @@ misc-frimer|(slang) to show off|frimer|||||frimer|||||
 misc-garder la tête froide|keep a cool head|garder la tête froide|||||garder la tête froide|||||
 misc-il fait bon|the weather is nice|il fait bon|||||il fait bon|||||
 misc-il ya de l'eau dans le gaz|There's trouble brewing|il ya de l'eau dans le gaz|||||il ya de l'eau dans le gaz|||||
+misc-jouer cartes sur table|put your cards on the table (be transparent)|jouer cartes sur table|||||jouer cartes sur table|||||
+misc-la prise en main|(games) controls|la prise en main|||||la prise en main|||||
 misc-laisser de côté|to set/put aside|laisser de côté|||||laisser de côté|||||
 misc-le fond indiciel|ETF|le fond indiciel|||||le fond indiciel|||||
 misc-le tacle glissé|sliding tackle|le tacle glissé|||||le tacle glissé|||||
 misc-les doigts dans le nez|easy peasy|les doigts dans le nez|||||les doigts dans le nez|||||
+misc-les dés sont jetés|the die is cast (the decision is mmade)|les dés sont jetés|||||les dés sont jetés|||||
 misc-lever le pied|(motorsport) to ease off|lever le pied|||||lever le pied|||||
 misc-lâcher l'affaire|to give up|lâcher l'affaire|||||lâcher l'affaire|||||
 misc-mettre les gaz|To accelerate hard|mettre les gaz|||||mettre les gaz|||||
@@ -78,11 +83,14 @@ misc-se jeter à l'eau|to take the plunge|se jeter à l'eau|||||se jeter à l'ea
 misc-se la couler douce|(slang) to take it easy|se la couler douce|||||se la couler douce|||||
 misc-servez-vous|Help yourself (at dining table)|servez-vous|||||servez-vous|||||
 misc-sortir du lot|to stand out from the crowd|sortir du lot|||||sortir du lot|||||
+misc-tirer son épingle du jeu|(games) to succeed despite difficulty|tirer son épingle du jeu|||||tirer son épingle du jeu|||||
 misc-tomber dans les pommes|to pass out|tomber dans les pommes|||||tomber dans les pommes|||||
 misc-tu reprendras bien un peu de ...?|Will you have some more...? (polite)|tu reprendras bien un peu de ...?|||||tu reprendras bien un peu de ...?|||||
 misc-tu veux ma photo|Want a photo? (you're staring)|tu veux ma photo|||||tu veux ma photo|||||
 misc-un cercle vertueux|virtuous circle|un cercle vertueux|||||un cercle vertueux|||||
 misc-un cercle vicieux|vicious circle|un cercle vicieux|||||un cercle vicieux|||||
+misc-un monde ouvert|(games) open world|un monde ouvert|||||un monde ouvert|||||
+misc-une quête annexe|(games) side quest|une quête annexe|||||une quête annexe|||||
 misc-à fond la caisse|flat out|à fond la caisse|||||à fond la caisse|||||
 misc-à la loyale|fair and square|à la loyale|||||à la loyale|||||
 misc-ça craint|(slang) it sucks|ça craint|||||ça craint|||||
@@ -119,6 +127,7 @@ noun-freinage|Noun: action of braking/ deceleration|freinage|le freinage||les fr
 noun-grip|Noun: grip|grip|le grip||les grips|||||||
 noun-hausse|Noun: rise/ increase|hausse||l'hausse||les hausses||||||
 noun-inflation|Noun: (financial) inflation|inflation||l'inflation||les inflations||||||
+noun-jouabilité|Noun: |jouabilité||la jouabilité||les jouabilités||||||
 noun-ligne d'arrivée|Noun: finish line|ligne d'arrivée||la ligne d'arrivée||les lignes d'arrivée||||||
 noun-liquidité|Noun: liquidity|liquidité||la liquidité||les liquidités||||||
 noun-lucarne|Noun: (football) The upper corners of the goal|lucarne||la lucarne||les lucarnes||||||
@@ -171,6 +180,8 @@ verb-concevoir|Verb: to conceive (an idea), to design|concevoir||||||concevoir|c
 verb-contourner|Verb: to circumvent/ bypass|contourner||||||contourner|contourné|contournant||
 verb-diversifier|Verb: to diversify|diversifier||||||diversifier|diversifié|diversifiant||
 verb-doubler|Verb: To overtake, to double|doubler||||||doubler|doublé|doublant||
+verb-démarquer|Verb: (reflexive) to stand out|démarquer||||||démarquer|démarqué|démarquant||
+verb-démontrer|Verb: to demonstrate|démontrer||||||démontrer|démontré|démontrant||
 verb-déraper|Verb: to skid/ slide|déraper||||||déraper|dérapé|dérapant||
 verb-détremper|Verb: to soak|détremper||||||détremper|détrempé|détrempant||
 verb-emparer|Verb: (reflexive) to seize/ get hold of (+ de)|emparer||||||emparer|emparé|emparant||

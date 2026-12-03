@@ -6,6 +6,7 @@
 | claqué | claqué | claquée | claqués | claquées | (slang) exhausted |  | [Link](<https://en.wiktionary.org/wiki/claqué#French>) |
 | crevé | crevé | crevée | crevés | crevées | (slang) exhausted |  | [Link](<https://en.wiktionary.org/wiki/crevé#French>) |
 | crispé | crispé | crispée | crispés | crispées | tense/ edgy/ nervous |  | [Link](<https://en.wiktionary.org/wiki/crispé#French>) |
+| exigeant | exigeant | exigeante | exigeants | exigeantes | demanding/ exacting/ strict |  | [Link](<https://en.wiktionary.org/wiki/exigeant#French>) |
 | indolent | indolent | indolente | indolents | indolentes | indolent (habitually lazy) |  | [Link](<https://en.wiktionary.org/wiki/indolent#French>) |
 | névrosé | névrosé | névrosée | névrosés | névrosées | neurotic |  | [Link](<https://en.wiktionary.org/wiki/névrosé#French>) |
 | nickel | nickel |  |  |  | (slang) perfect/ bang on |  | [Link](<https://en.wiktionary.org/wiki/nickel#French>) |
@@ -35,6 +36,7 @@
 | avoir le seum | avoir le seum | (slang) to be gutted/ bitter |  | [Link](<https://en.wiktionary.org/wiki/avoir le seum#French>) |
 | avoir les boules | avoir les boules | to be pissed off |  | [Link](<https://en.wiktionary.org/wiki/avoir les boules#French>) |
 | avoir les dents longues | avoir les dents longues | to be ambitious |  | [Link](<https://en.wiktionary.org/wiki/avoir les dents longues#French>) |
+| avoir plus d'un tour dans son sac | avoir plus d'un tour dans son sac | Have another trick up the sleeve |  | [Link](<https://en.wiktionary.org/wiki/avoir plus d'un tour dans son sac#French>) |
 | avoir un chat dans la gorge | avoir un chat dans la gorge | to have a frog in the throat |  | [Link](<https://en.wiktionary.org/wiki/avoir un chat dans la gorge#French>) |
 | avoir un coup de barre | avoir un coup de barre | to hit a wall |  | [Link](<https://en.wiktionary.org/wiki/avoir un coup de barre#French>) |
 | avoir une longueur d'avance | avoir une longueur d'avance | to have an edge/ advantage |  | [Link](<https://en.wiktionary.org/wiki/avoir une longueur d'avance#French>) |
@@ -72,11 +74,13 @@
 | le fond indiciel | le fond indiciel | ETF |  | [Link](<https://en.wiktionary.org/wiki/le fond indiciel#French>) |
 | frimer | frimer | (slang) to show off |  | [Link](<https://en.wiktionary.org/wiki/frimer#French>) |
 | garder la tête froide | garder la tête froide | keep a cool head |  | [Link](<https://en.wiktionary.org/wiki/garder la tête froide#French>) |
+| jouer cartes sur table | jouer cartes sur table | put your cards on the table (be transparent) |  | [Link](<https://en.wiktionary.org/wiki/jouer cartes sur table#French>) |
 | il fait bon | il fait bon | the weather is nice |  | [Link](<https://en.wiktionary.org/wiki/il fait bon#French>) |
 | il ya de l'eau dans le gaz | il ya de l'eau dans le gaz | There's trouble brewing |  | [Link](<https://en.wiktionary.org/wiki/il ya de l'eau dans le gaz#French>) |
 | lâcher l'affaire | lâcher l'affaire | to give up |  | [Link](<https://en.wiktionary.org/wiki/lâcher l'affaire#French>) |
 | laisser de côté | laisser de côté | to set/put aside |  | [Link](<https://en.wiktionary.org/wiki/laisser de côté#French>) |
 | le tacle glissé | le tacle glissé | sliding tackle |  | [Link](<https://en.wiktionary.org/wiki/le tacle glissé#French>) |
+| les dés sont jetés | les dés sont jetés | the die is cast (the decision is mmade) |  | [Link](<https://en.wiktionary.org/wiki/les dés sont jetés#French>) |
 | les doigts dans le nez | les doigts dans le nez | easy peasy |  | [Link](<https://en.wiktionary.org/wiki/les doigts dans le nez#French>) |
 | lever le pied | lever le pied | (motorsport) to ease off |  | [Link](<https://en.wiktionary.org/wiki/lever le pied#French>) |
 | ménager ses pneus | ménager ses pneus | to look after the tyres |  | [Link](<https://en.wiktionary.org/wiki/ménager ses pneus#French>) |
@@ -84,6 +88,7 @@
 | mettre les pieds dans le plat | mettre les pieds dans le plat | to make a gaffe |  | [Link](<https://en.wiktionary.org/wiki/mettre les pieds dans le plat#French>) |
 | mettre son grain de sel | mettre son grain de sel | to give your opinion without being asked |  | [Link](<https://en.wiktionary.org/wiki/mettre son grain de sel#French>) |
 | mine de rien | mine de rien | Quietly, without seeming to... To do something discretely |  | [Link](<https://en.wiktionary.org/wiki/mine de rien#French>) |
+| un monde ouvert | un monde ouvert | (games) open world |  | [Link](<https://en.wiktionary.org/wiki/un monde ouvert#French>) |
 | on n'est pas sortis de l'auberge | on n'est pas sortis de l'auberge | We're not out of the woods yet |  | [Link](<https://en.wiktionary.org/wiki/on n'est pas sortis de l'auberge#French>) |
 | on passe à table? | on passe à table? | Shall we sit down to eat? |  | [Link](<https://en.wiktionary.org/wiki/on passe à table?#French>) |
 | partir en vrille | partir en vrille | to spin out of control |  | [Link](<https://en.wiktionary.org/wiki/partir en vrille#French>) |
@@ -92,7 +97,9 @@
 | poser un lapin à quelqu'un | poser un lapin à quelqu'un | to stand someone up |  | [Link](<https://en.wiktionary.org/wiki/poser un lapin à quelqu'un#French>) |
 | prendre la corde | prendre la corde | To hug the inside line |  | [Link](<https://en.wiktionary.org/wiki/prendre la corde#French>) |
 | prendre ses jambes à son cou | prendre ses jambes à son cou | to run for it |  | [Link](<https://en.wiktionary.org/wiki/prendre ses jambes à son cou#French>) |
+| la prise en main | la prise en main | (games) controls |  | [Link](<https://en.wiktionary.org/wiki/la prise en main#French>) |
 | quand on parle du loup | quand on parle du loup | speak of the devil |  | [Link](<https://en.wiktionary.org/wiki/quand on parle du loup#French>) |
+| une quête annexe | une quête annexe | (games) side quest |  | [Link](<https://en.wiktionary.org/wiki/une quête annexe#French>) |
 | renverser la vapeur | renverser la vapeur | make a comeback |  | [Link](<https://en.wiktionary.org/wiki/renverser la vapeur#French>) |
 | se faire déborder | se faire déborder | to get overtaken wide |  | [Link](<https://en.wiktionary.org/wiki/se faire déborder#French>) |
 | se la couler douce | se la couler douce | (slang) to take it easy |  | [Link](<https://en.wiktionary.org/wiki/se la couler douce#French>) |
@@ -101,6 +108,7 @@
 | se jeter à l'eau | se jeter à l'eau | to take the plunge |  | [Link](<https://en.wiktionary.org/wiki/se jeter à l'eau#French>) |
 | servez-vous | servez-vous | Help yourself (at dining table) |  | [Link](<https://en.wiktionary.org/wiki/servez-vous#French>) |
 | sortir du lot | sortir du lot | to stand out from the crowd |  | [Link](<https://en.wiktionary.org/wiki/sortir du lot#French>) |
+| tirer son épingle du jeu | tirer son épingle du jeu | (games) to succeed despite difficulty |  | [Link](<https://en.wiktionary.org/wiki/tirer son épingle du jeu#French>) |
 | tomber dans les pommes | tomber dans les pommes | to pass out |  | [Link](<https://en.wiktionary.org/wiki/tomber dans les pommes#French>) |
 | tu reprendras bien un peu de ...? | tu reprendras bien un peu de ...? | Will you have some more...? (polite) |  | [Link](<https://en.wiktionary.org/wiki/tu reprendras bien un peu de ...?#French>) |
 | tu veux ma photo | tu veux ma photo | Want a photo? (you're staring) |  | [Link](<https://en.wiktionary.org/wiki/tu veux ma photo#French>) |
@@ -131,6 +139,7 @@
 | grip | le grip |  | les grips |  | grip |  | [Link](<https://en.wiktionary.org/wiki/grip#French>) |
 | hausse |  | l'hausse |  | les hausses | rise/ increase |  | [Link](<https://en.wiktionary.org/wiki/hausse#French>) |
 | inflation |  | l'inflation |  | les inflations | (financial) inflation |  | [Link](<https://en.wiktionary.org/wiki/inflation#French>) |
+| jouabilité |  | la jouabilité |  | les jouabilités |  |  | [Link](<https://en.wiktionary.org/wiki/jouabilité#French>) |
 | ligne d'arrivée |  | la ligne d'arrivée |  | les lignes d'arrivée | finish line |  | [Link](<https://en.wiktionary.org/wiki/ligne d'arrivée#French>) |
 | liquidité |  | la liquidité |  | les liquidités | liquidity |  | [Link](<https://en.wiktionary.org/wiki/liquidité#French>) |
 | lucarne |  | la lucarne |  | les lucarnes | (football) The upper corners of the goal |  | [Link](<https://en.wiktionary.org/wiki/lucarne#French>) |
@@ -181,6 +190,8 @@
 | chausser | chausser | chaussé | chaussant | to shoe, to put on footwear |  | [Link](<https://en.wiktionary.org/wiki/chausser#French>) |
 | concevoir | concevoir | conçu | concevant | to conceive (an idea), to design |  | [Link](<https://en.wiktionary.org/wiki/concevoir#French>) |
 | contourner | contourner | contourné | contournant | to circumvent/ bypass |  | [Link](<https://en.wiktionary.org/wiki/contourner#French>) |
+| démarquer | démarquer | démarqué | démarquant | (reflexive) to stand out |  | [Link](<https://en.wiktionary.org/wiki/démarquer#French>) |
+| démontrer | démontrer | démontré | démontrant | to demonstrate |  | [Link](<https://en.wiktionary.org/wiki/démontrer#French>) |
 | déraper | déraper | dérapé | dérapant | to skid/ slide |  | [Link](<https://en.wiktionary.org/wiki/déraper#French>) |
 | détremper | détremper | détrempé | détrempant | to soak |  | [Link](<https://en.wiktionary.org/wiki/détremper#French>) |
 | diversifier | diversifier | diversifié | diversifiant | to diversify |  | [Link](<https://en.wiktionary.org/wiki/diversifier#French>) |
