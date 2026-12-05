@@ -4,6 +4,7 @@
 #deck:French Courses::Tutoring::Vocab
 adj-chelou|chelou|chelou|cheloue|chelous|cheloues|||||Adjective: (slang) weird||
 adj-claqué|claqué|claqué|claquée|claqués|claquées|||||Adjective: (slang) exhausted||
+adj-compatissant|compatissant|compatissant|compatissante|compatissants|compatissantes|||||Adjective: compassionate||
 adj-crevé|crevé|crevé|crevée|crevés|crevées|||||Adjective: (slang) exhausted||
 adj-crispé|crispé|crispé|crispée|crispés|crispées|||||Adjective: tense/ edgy/ nervous||
 adj-exigeant|exigeant|exigeant|exigeante|exigeants|exigeantes|||||Adjective: demanding/ exacting/ strict||
@@ -11,6 +12,7 @@ adj-indolent|indolent|indolent|indolente|indolents|indolentes|||||Adjective: ind
 adj-nickel|nickel|nickel||||||||Adjective: (slang) perfect/ bang on||
 adj-névrosé|névrosé|névrosé|névrosée|névrosés|névrosées|||||Adjective: neurotic||
 adj-piégeux|piégeux|piégeux|piégeuse|piégeux|piégeuses|||||Adjective: tricky, dangerous||
+adj-rauque|rauque|rauque||rauques||||||Adjective: hoarse (voice)||
 adj-redoutable|redoutable|redoutable||redoutable||||||Adjective: formidable||
 adj-relou|relou|relou|reloue|relous|reloues|||||Adjective: irritating/ frustrating||
 adj-réglementaire|réglementaire|réglementaire||réglementaires||||||Adjective: regulatory (e.g. regulation time in sport)||
@@ -46,9 +48,11 @@ misc-chercher midi à quatorze heures|chercher midi à quatorze heures|||||cherc
 misc-couper la trajectoire|couper la trajectoire|||||couper la trajectoire||||to cut across the line of another driver||
 misc-coûter les yeux de la tête|coûter les yeux de la tête|||||coûter les yeux de la tête||||to cost an arm and a leg||
 misc-en avoir ras-le-bol|en avoir ras-le-bol|||||en avoir ras-le-bol||||(slang) to be fed up||
+misc-en tout cas|en tout cas|||||en tout cas||||anyway/ at any rate||
 misc-faire l'intérieur|faire l'intérieur|||||faire l'intérieur||||To overtake on the inside||
 misc-faire le malade|faire le malade|||||faire le malade||||to chuck a sickie||
 misc-faites comme chez vous|faites comme chez vous|||||faites comme chez vous||||Make yourself at home (to welcome someone)||
+misc-freiner des quatre fers|freiner des quatre fers|||||freiner des quatre fers||||to hit all the brakes||
 misc-frimer|frimer|||||frimer||||(slang) to show off||
 misc-garder la tête froide|garder la tête froide|||||garder la tête froide||||keep a cool head||
 misc-il fait bon|il fait bon|||||il fait bon||||the weather is nice||
@@ -58,6 +62,7 @@ misc-la prise en main|la prise en main|||||la prise en main||||(games) controls|
 misc-laisser de côté|laisser de côté|||||laisser de côté||||to set/put aside||
 misc-le fond indiciel|le fond indiciel|||||le fond indiciel||||ETF||
 misc-le tacle glissé|le tacle glissé|||||le tacle glissé||||sliding tackle||
+misc-le vin d'honneur|le vin d'honneur|||||le vin d'honneur||||wedding reception||
 misc-les doigts dans le nez|les doigts dans le nez|||||les doigts dans le nez||||easy peasy||
 misc-les dés sont jetés|les dés sont jetés|||||les dés sont jetés||||the die is cast (the decision is mmade)||
 misc-lever le pied|lever le pied|||||lever le pied||||(motorsport) to ease off||
@@ -76,6 +81,7 @@ misc-prendre la corde|prendre la corde|||||prendre la corde||||To hug the inside
 misc-prendre ses jambes à son cou|prendre ses jambes à son cou|||||prendre ses jambes à son cou||||to run for it||
 misc-péter les plombs|péter les plombs|||||péter les plombs||||to lose it (lose your calm)||
 misc-quand on parle du loup|quand on parle du loup|||||quand on parle du loup||||speak of the devil||
+misc-quoi qu'il en soit|quoi qu'il en soit|||||quoi qu'il en soit||||be that as it may/ anyway||
 misc-renverser la vapeur|renverser la vapeur|||||renverser la vapeur||||make a comeback||
 misc-se faire déborder|se faire déborder|||||se faire déborder||||to get overtaken wide||
 misc-se faire porter pâle|se faire porter pâle|||||se faire porter pâle||||to chuck a sickie||
@@ -83,6 +89,7 @@ misc-se jeter à l'eau|se jeter à l'eau|||||se jeter à l'eau||||to take the pl
 misc-se la couler douce|se la couler douce|||||se la couler douce||||(slang) to take it easy||
 misc-servez-vous|servez-vous|||||servez-vous||||Help yourself (at dining table)||
 misc-sortir du lot|sortir du lot|||||sortir du lot||||to stand out from the crowd||
+misc-souffler à l'oreille|souffler à l'oreille|||||souffler à l'oreille||||to whisper||
 misc-tirer son épingle du jeu|tirer son épingle du jeu|||||tirer son épingle du jeu||||(games) to succeed despite difficulty||
 misc-tomber dans les pommes|tomber dans les pommes|||||tomber dans les pommes||||to pass out||
 misc-tu reprendras bien un peu de ...?|tu reprendras bien un peu de ...?|||||tu reprendras bien un peu de ...?||||Will you have some more...? (polite)||
@@ -107,6 +114,7 @@ misc-être en pole position|être en pole position|||||être en pole position|||
 misc-être en roue libre|être en roue libre|||||être en roue libre||||to coast||
 misc-être à la dèche|être à la dèche|||||être à la dèche||||(slang) to be broke||
 noun-adhérence|adhérence||l'adhérence||les adhérences|||||Noun: grip||
+noun-alliance|alliance||l'alliance||les alliances|||||Noun: alliance, wedding ring||
 noun-aprèm|aprèm|l'aprèm||||||||Noun: (slang) afternoon||
 noun-bac à gravier|bac à gravier|le bac à gravier||||||||Noun: gravel trap||
 noun-bac|bac|le bac||les bacs||||||Noun: vat/ tray/ box||
@@ -121,8 +129,12 @@ noun-coquille|coquille||la coquille||les coquilles|||||Noun: shell, typo||
 noun-coup de maître|coup de maître|le coup de maître||les coups de maître||||||Noun: masterstroke||
 noun-courbe|courbe||la courbe||les courbes|||||Noun: curve||
 noun-daron|daron|le daron|la daronne|les darons||||||Noun: (slang) parent||
+noun-donne|donne||la donne||les donnes|||||Noun: (figurative) predicament/ situation||
+noun-déception|déception||la déception||les déceptions|||||Noun: disappointment||
 noun-dé|dé|le dé||les dés||||||Noun: die (dice)||
+noun-engouement|engouement|l'engouement||les engouements||||||Noun: craze (keen interest)||
 noun-envol|envol|l'envol||les envols||||||Noun: takeoff||
+noun-faire-part|faire-part|le faire-part||||||||Noun: wedding invitation||
 noun-freinage|freinage|le freinage||les freinages||||||Noun: action of braking/ deceleration||
 noun-grip|grip|le grip||les grips||||||Noun: grip||
 noun-hausse|hausse||l'hausse||les hausses|||||Noun: rise/ increase||
@@ -130,6 +142,7 @@ noun-inflation|inflation||l'inflation||les inflations|||||Noun: (financial) infl
 noun-jouabilité|jouabilité||la jouabilité||les jouabilités|||||Noun: ||
 noun-ligne d'arrivée|ligne d'arrivée||la ligne d'arrivée||les lignes d'arrivée|||||Noun: finish line||
 noun-liquidité|liquidité||la liquidité||les liquidités|||||Noun: liquidity||
+noun-location|location||la location||les locations|||||Noun: rental||
 noun-lucarne|lucarne||la lucarne||les lucarnes|||||Noun: (football) The upper corners of the goal||
 noun-manœuvre|manœuvre||la manœuvre||les manœuvre|||||Noun: move, manoeuvre||
 noun-match nul|match nul|le match nul||les matchs nuls||||||Noun: tie/ draw in a match||
@@ -139,6 +152,7 @@ noun-motard|motard|le motard|la motarde|les motards||||||Noun: motorcyclist (esp
 noun-muret|muret|le muret||les murets||||||Noun: small wall||
 noun-mêlée|mêlée||la mêlée||les mêlées|||||Noun: brawl, (rugby) scrum||
 noun-passe décisive|passe décisive||la passe décisive||les passes décisives|||||Noun: (football) assist||
+noun-passif|passif|le passif||les passifs||||||Noun: (finance) liability||
 noun-patrimoine|patrimoine|le patrimoine||les patrimoines||||||Noun: capital/ holdings, heritage, estate||
 noun-pick up|pick up|le pick up||||||||Noun: ute||
 noun-pion|pion|le pion||les pions||||||Noun: pawn, (board game) figure||
@@ -149,6 +163,8 @@ noun-pneu|pneu|le pneu||les pneus||||||Noun: tyre||
 noun-poteau|poteau|le poteau||les poteaux||||||Noun: pole, goalpost||
 noun-pouvoir d'achat|pouvoir d'achat|le pouvoir d'achat||||||||Noun: buying power||
 noun-rendement|rendement|le rendement||les rendements||||||Noun: (financial) return/ output/ yield||
+noun-revente|revente||la revente||les reventes|||||Noun: resale||
+noun-revers|revers|le revers||||||||Noun: reverse/back side, downside||
 noun-sous-virage|sous-virage|le sous-virage||les sous-virages||||||Noun: understeer||
 noun-stand|stand|le stand||les stands||||||Noun: (motorsport) pit, stand (like a stall)||
 noun-survirage|survirage|le survirage||les survirages||||||Noun: oversteer||
@@ -157,6 +173,7 @@ noun-taf|taf|le taf||les tafs||||||Noun: work/ job||
 noun-taux de change|taux de change|le taux de change||||||||Noun: exchange rate||
 noun-tournant|tournant|le tournant||les tournants||||||Noun: turning point||
 noun-tribune|tribune||la tribune||les tribunes|||||Noun: platform/ podium, grandstand||
+noun-tromperie|tromperie||la tromperie||les tromperies|||||Noun: deception||
 noun-tête-à-queue|tête-à-queue|le tête-à-queue||les tête-à-queues||||||Noun: spin||
 noun-undercut|undercut|l'undercut||les undercuts||||||Noun: undercut strategy||
 noun-vibreur|vibreur|le vibreur||les vibreurs||||||Noun: kerb/ rumble strip||
@@ -185,8 +202,11 @@ verb-démontrer|démontrer||||||démontrer|démontré|démontrant|Verb: to demon
 verb-déraper|déraper||||||déraper|dérapé|dérapant|Verb: to skid/ slide||
 verb-détremper|détremper||||||détremper|détrempé|détrempant|Verb: to soak||
 verb-emparer|emparer||||||emparer|emparé|emparant|Verb: (reflexive) to seize/ get hold of (+ de)||
+verb-emprunter|emprunter||||||emprunter|emprunté|empruntant|Verb: to borrow||
 verb-enliser|enliser||||||enliser|enlisé|enlisant|Verb: to get something stuck in mud/ sand||
+verb-faillir|faillir||||||faillir|failli|faillant|Verb: to almost do something||
 verb-franchir|franchir||||||franchir|franchi|franchissant|Verb: to cross (a line), to pass (an obstacle), to cover (a distance)||
+verb-générer|générer||||||générer|généré|générant|Verb: to generate||
 verb-gêner|gêner||||||gêner|gêné|gênant|Verb: to bother/ annoy/ irritate, to embarrass, (reflexive) to be bothered||
 verb-halluciner|halluciner||||||halluciner|halluciné|hallucinant|Verb: to hallucinate, (slang) to be flabbergasted||
 verb-kiffer|kiffer||||||kiffer|kiffé|kiffant|Verb: (slang) to love/ really enjoy||
@@ -195,11 +215,14 @@ verb-mater|mater||||||mater|maté|matant|Verb: (slang) to watch/ ogle||
 verb-miser|miser||||||miser|misé|misant|Verb: to place a bet||
 verb-parvenir|parvenir||||||parvenir|parvenu|parvenant|Verb: to succeed (à + infinitif), to reach (à)||
 verb-patiner|patiner||||||patiner|patiné|patinant|Verb: to ice skate, (motorsport) to spin wheels without going anywhere||
+verb-peser|peser||||||peser|pesé|pesant|Verb: to weigh, to burden||
 verb-piquer|piquer||||||piquer|piqué|piquant|Verb: (slang) to steal||
 verb-planter|planter||||||planter|planté|plantant|Verb: to plant, to drive in (a nail), (reflexive, slang) to fail||
 verb-plébisciter|plébisciter||||||plébisciter|plébiscité|plébiscitant|Verb: to approve overwhelmingly||
 verb-pointer|pointer||||||pointer|pointé|pointant|Verb: to point at, (reflexive) (slang) to show up||
 verb-qualifier|qualifier||||||qualifier|qualifié|qualifiant|Verb: (reflexive) (sports) to qualify||
+verb-rivaliser|rivaliser||||||rivaliser|rivalisé|rivalisant|Verb: to compete||
+verb-souffler|souffler||||||souffler|soufflé|soufflant|Verb: to blow||
 verb-stocker|stocker||||||stocker|stocké|stockant|Verb: to store/ stock up||
 verb-tchatcher|tchatcher||||||tchatcher|tchatché|tchatchant|Verb: (slang) to chat||
 verb-tricher|tricher||||||tricher|triché|trichant|Verb: to cheat||

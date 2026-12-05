@@ -220,7 +220,7 @@ class AdjectivePreposition(ParsedFileType):
 
 @dataclass(frozen=True)
 class VerbPreposition(ParsedFileType):
-    FIELDS = ["Verb", "Prolative Usage", "A Usage", "De Usage", "Avec Usage"]
+    FIELDS = ["Verb", "Prolative Usage", "A Usage", "De Usage", "Avec Usage", "Par Usage"]
     NOTE_TYPE = "Verb Prepositions"
     DECK_NAME = "Verb Prepositions"
 
@@ -229,7 +229,7 @@ class VerbPreposition(ParsedFileType):
     a_usage: str | None
     de_usage: str | None
     avec_usage: str | None
-
+    par_usage: str | None
     def to_dict(self):
         return OrderedDict([
             ("Verb", self.verb),
@@ -237,6 +237,7 @@ class VerbPreposition(ParsedFileType):
             ("A Usage", self.a_usage),
             ("De Usage", self.de_usage),
             ("Avec Usage", self.avec_usage),
+            ("Par Usage", self.par_usage),
         ])
 
 

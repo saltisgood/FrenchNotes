@@ -4,6 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | chelou | chelou | cheloue | chelous | cheloues | (slang) weird |  | [Link](<https://en.wiktionary.org/wiki/chelou#French>) |
 | claqué | claqué | claquée | claqués | claquées | (slang) exhausted |  | [Link](<https://en.wiktionary.org/wiki/claqué#French>) |
+| compatissant | compatissant | compatissante | compatissants | compatissantes | compassionate |  | [Link](<https://en.wiktionary.org/wiki/compatissant#French>) |
 | crevé | crevé | crevée | crevés | crevées | (slang) exhausted |  | [Link](<https://en.wiktionary.org/wiki/crevé#French>) |
 | crispé | crispé | crispée | crispés | crispées | tense/ edgy/ nervous |  | [Link](<https://en.wiktionary.org/wiki/crispé#French>) |
 | exigeant | exigeant | exigeante | exigeants | exigeantes | demanding/ exacting/ strict |  | [Link](<https://en.wiktionary.org/wiki/exigeant#French>) |
@@ -11,6 +12,7 @@
 | névrosé | névrosé | névrosée | névrosés | névrosées | neurotic |  | [Link](<https://en.wiktionary.org/wiki/névrosé#French>) |
 | nickel | nickel |  |  |  | (slang) perfect/ bang on |  | [Link](<https://en.wiktionary.org/wiki/nickel#French>) |
 | piégeux | piégeux | piégeuse | piégeux | piégeuses | tricky, dangerous |  | [Link](<https://en.wiktionary.org/wiki/piégeux#French>) |
+| rauque | rauque |  | rauques |  | hoarse (voice) |  | [Link](<https://en.wiktionary.org/wiki/rauque#French>) |
 | redoutable | redoutable |  | redoutable |  | formidable |  | [Link](<https://en.wiktionary.org/wiki/redoutable#French>) |
 | réglementaire | réglementaire |  | réglementaires |  | regulatory (e.g. regulation time in sport) |  | [Link](<https://en.wiktionary.org/wiki/réglementaire#French>) |
 | relou | relou | reloue | relous | reloues | irritating/ frustrating |  | [Link](<https://en.wiktionary.org/wiki/relou#French>) |
@@ -62,6 +64,7 @@
 | couper la trajectoire | couper la trajectoire | to cut across the line of another driver |  | [Link](<https://en.wiktionary.org/wiki/couper la trajectoire#French>) |
 | coûter les yeux de la tête | coûter les yeux de la tête | to cost an arm and a leg |  | [Link](<https://en.wiktionary.org/wiki/coûter les yeux de la tête#French>) |
 | en avoir ras-le-bol | en avoir ras-le-bol | (slang) to be fed up |  | [Link](<https://en.wiktionary.org/wiki/en avoir ras-le-bol#French>) |
+| en tout cas | en tout cas | anyway/ at any rate |  | [Link](<https://en.wiktionary.org/wiki/en tout cas#French>) |
 | être à la dèche | être à la dèche | (slang) to be broke |  | [Link](<https://en.wiktionary.org/wiki/être à la dèche#French>) |
 | être au taquet | être au taquet | to be at the limit |  | [Link](<https://en.wiktionary.org/wiki/être au taquet#French>) |
 | être blanc comme un linge | être blanc comme un linge | white as a sheet |  | [Link](<https://en.wiktionary.org/wiki/être blanc comme un linge#French>) |
@@ -72,6 +75,7 @@
 | faire l'intérieur | faire l'intérieur | To overtake on the inside |  | [Link](<https://en.wiktionary.org/wiki/faire l'intérieur#French>) |
 | faites comme chez vous | faites comme chez vous | Make yourself at home (to welcome someone) |  | [Link](<https://en.wiktionary.org/wiki/faites comme chez vous#French>) |
 | le fond indiciel | le fond indiciel | ETF |  | [Link](<https://en.wiktionary.org/wiki/le fond indiciel#French>) |
+| freiner des quatre fers | freiner des quatre fers | to hit all the brakes |  | [Link](<https://en.wiktionary.org/wiki/freiner des quatre fers#French>) |
 | frimer | frimer | (slang) to show off |  | [Link](<https://en.wiktionary.org/wiki/frimer#French>) |
 | garder la tête froide | garder la tête froide | keep a cool head |  | [Link](<https://en.wiktionary.org/wiki/garder la tête froide#French>) |
 | jouer cartes sur table | jouer cartes sur table | put your cards on the table (be transparent) |  | [Link](<https://en.wiktionary.org/wiki/jouer cartes sur table#French>) |
@@ -100,6 +104,7 @@
 | la prise en main | la prise en main | (games) controls |  | [Link](<https://en.wiktionary.org/wiki/la prise en main#French>) |
 | quand on parle du loup | quand on parle du loup | speak of the devil |  | [Link](<https://en.wiktionary.org/wiki/quand on parle du loup#French>) |
 | une quête annexe | une quête annexe | (games) side quest |  | [Link](<https://en.wiktionary.org/wiki/une quête annexe#French>) |
+| quoi qu'il en soit | quoi qu'il en soit | be that as it may/ anyway |  | [Link](<https://en.wiktionary.org/wiki/quoi qu'il en soit#French>) |
 | renverser la vapeur | renverser la vapeur | make a comeback |  | [Link](<https://en.wiktionary.org/wiki/renverser la vapeur#French>) |
 | se faire déborder | se faire déborder | to get overtaken wide |  | [Link](<https://en.wiktionary.org/wiki/se faire déborder#French>) |
 | se la couler douce | se la couler douce | (slang) to take it easy |  | [Link](<https://en.wiktionary.org/wiki/se la couler douce#French>) |
@@ -108,14 +113,17 @@
 | se jeter à l'eau | se jeter à l'eau | to take the plunge |  | [Link](<https://en.wiktionary.org/wiki/se jeter à l'eau#French>) |
 | servez-vous | servez-vous | Help yourself (at dining table) |  | [Link](<https://en.wiktionary.org/wiki/servez-vous#French>) |
 | sortir du lot | sortir du lot | to stand out from the crowd |  | [Link](<https://en.wiktionary.org/wiki/sortir du lot#French>) |
+| souffler à l'oreille | souffler à l'oreille | to whisper |  | [Link](<https://en.wiktionary.org/wiki/souffler à l'oreille#French>) |
 | tirer son épingle du jeu | tirer son épingle du jeu | (games) to succeed despite difficulty |  | [Link](<https://en.wiktionary.org/wiki/tirer son épingle du jeu#French>) |
 | tomber dans les pommes | tomber dans les pommes | to pass out |  | [Link](<https://en.wiktionary.org/wiki/tomber dans les pommes#French>) |
 | tu reprendras bien un peu de ...? | tu reprendras bien un peu de ...? | Will you have some more...? (polite) |  | [Link](<https://en.wiktionary.org/wiki/tu reprendras bien un peu de ...?#French>) |
 | tu veux ma photo | tu veux ma photo | Want a photo? (you're staring) |  | [Link](<https://en.wiktionary.org/wiki/tu veux ma photo#French>) |
+| le vin d'honneur | le vin d'honneur | wedding reception |  | [Link](<https://en.wiktionary.org/wiki/le vin d'honneur#French>) |
 ## Nouns
 | Word | Masculine Singular | Feminine Singular | Masculine Plural | Feminine Plural | Basic meanings of word | Example sentences | Wiktionary |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | adhérence |  | l'adhérence |  | les adhérences | grip |  | [Link](<https://en.wiktionary.org/wiki/adhérence#French>) |
+| alliance |  | l'alliance |  | les alliances | alliance, wedding ring |  | [Link](<https://en.wiktionary.org/wiki/alliance#French>) |
 | aprèm | l'aprèm |  |  |  | (slang) afternoon |  | [Link](<https://en.wiktionary.org/wiki/aprèm#French>) |
 | bac | le bac |  | les bacs |  | vat/ tray/ box |  | [Link](<https://en.wiktionary.org/wiki/bac#French>) |
 | bac à gravier | le bac à gravier |  |  |  | gravel trap |  | [Link](<https://en.wiktionary.org/wiki/bac à gravier#French>) |
@@ -131,10 +139,14 @@
 | courbe |  | la courbe |  | les courbes | curve |  | [Link](<https://en.wiktionary.org/wiki/courbe#French>) |
 | daron | le daron | la daronne | les darons |  | (slang) parent |  | [Link](<https://en.wiktionary.org/wiki/daron#French>) |
 | dé | le dé |  | les dés |  | die (dice) |  | [Link](<https://en.wiktionary.org/wiki/dé#French>) |
+| déception |  | la déception |  | les déceptions | disappointment |  | [Link](<https://en.wiktionary.org/wiki/déception#French>) |
+| donne |  | la donne |  | les donnes | (figurative) predicament/ situation |  | [Link](<https://en.wiktionary.org/wiki/donne#French>) |
 | écart | l'écart |  | les écarts |  | interval/ gap |  | [Link](<https://en.wiktionary.org/wiki/écart#French>) |
 | égalité |  | l'égalité |  | les égalités | equality, (sport) tie |  | [Link](<https://en.wiktionary.org/wiki/égalité#French>) |
+| engouement | l'engouement |  | les engouements |  | craze (keen interest) |  | [Link](<https://en.wiktionary.org/wiki/engouement#French>) |
 | envol | l'envol |  | les envols |  | takeoff |  | [Link](<https://en.wiktionary.org/wiki/envol#French>) |
 | épargne |  | l'épargne |  | les épargnes | savings |  | [Link](<https://en.wiktionary.org/wiki/épargne#French>) |
+| faire-part | le faire-part |  |  |  | wedding invitation |  | [Link](<https://en.wiktionary.org/wiki/faire-part#French>) |
 | freinage | le freinage |  | les freinages |  | action of braking/ deceleration |  | [Link](<https://en.wiktionary.org/wiki/freinage#French>) |
 | grip | le grip |  | les grips |  | grip |  | [Link](<https://en.wiktionary.org/wiki/grip#French>) |
 | hausse |  | l'hausse |  | les hausses | rise/ increase |  | [Link](<https://en.wiktionary.org/wiki/hausse#French>) |
@@ -142,6 +154,7 @@
 | jouabilité |  | la jouabilité |  | les jouabilités |  |  | [Link](<https://en.wiktionary.org/wiki/jouabilité#French>) |
 | ligne d'arrivée |  | la ligne d'arrivée |  | les lignes d'arrivée | finish line |  | [Link](<https://en.wiktionary.org/wiki/ligne d'arrivée#French>) |
 | liquidité |  | la liquidité |  | les liquidités | liquidity |  | [Link](<https://en.wiktionary.org/wiki/liquidité#French>) |
+| location |  | la location |  | les locations | rental |  | [Link](<https://en.wiktionary.org/wiki/location#French>) |
 | lucarne |  | la lucarne |  | les lucarnes | (football) The upper corners of the goal |  | [Link](<https://en.wiktionary.org/wiki/lucarne#French>) |
 | manœuvre |  | la manœuvre |  | les manœuvre | move, manoeuvre |  | [Link](<https://en.wiktionary.org/wiki/manœuvre#French>) |
 | match nul | le match nul |  | les matchs nuls |  | tie/ draw in a match |  | [Link](<https://en.wiktionary.org/wiki/match nul#French>) |
@@ -151,6 +164,7 @@
 | motard | le motard | la motarde | les motards |  | motorcyclist (especially police) |  | [Link](<https://en.wiktionary.org/wiki/motard#French>) |
 | muret | le muret |  | les murets |  | small wall |  | [Link](<https://en.wiktionary.org/wiki/muret#French>) |
 | passe décisive |  | la passe décisive |  | les passes décisives | (football) assist |  | [Link](<https://en.wiktionary.org/wiki/passe décisive#French>) |
+| passif | le passif |  | les passifs |  | (finance) liability |  | [Link](<https://en.wiktionary.org/wiki/passif#French>) |
 | patrimoine | le patrimoine |  | les patrimoines |  | capital/ holdings, heritage, estate |  | [Link](<https://en.wiktionary.org/wiki/patrimoine#French>) |
 | pick up | le pick up |  |  |  | ute |  | [Link](<https://en.wiktionary.org/wiki/pick up#French>) |
 | pion | le pion |  | les pions |  | pawn, (board game) figure |  | [Link](<https://en.wiktionary.org/wiki/pion#French>) |
@@ -161,6 +175,8 @@
 | poteau | le poteau |  | les poteaux |  | pole, goalpost |  | [Link](<https://en.wiktionary.org/wiki/poteau#French>) |
 | pouvoir d'achat | le pouvoir d'achat |  |  |  | buying power |  | [Link](<https://en.wiktionary.org/wiki/pouvoir d'achat#French>) |
 | rendement | le rendement |  | les rendements |  | (financial) return/ output/ yield |  | [Link](<https://en.wiktionary.org/wiki/rendement#French>) |
+| revente |  | la revente |  | les reventes | resale |  | [Link](<https://en.wiktionary.org/wiki/revente#French>) |
+| revers | le revers |  |  |  | reverse/back side, downside |  | [Link](<https://en.wiktionary.org/wiki/revers#French>) |
 | sous-virage | le sous-virage |  | les sous-virages |  | understeer |  | [Link](<https://en.wiktionary.org/wiki/sous-virage#French>) |
 | stand | le stand |  | les stands |  | (motorsport) pit, stand (like a stall) |  | [Link](<https://en.wiktionary.org/wiki/stand#French>) |
 | survirage | le survirage |  | les survirages |  | oversteer |  | [Link](<https://en.wiktionary.org/wiki/survirage#French>) |
@@ -170,6 +186,7 @@
 | tête-à-queue | le tête-à-queue |  | les tête-à-queues |  | spin |  | [Link](<https://en.wiktionary.org/wiki/tête-à-queue#French>) |
 | tournant | le tournant |  | les tournants |  | turning point |  | [Link](<https://en.wiktionary.org/wiki/tournant#French>) |
 | tribune |  | la tribune |  | les tribunes | platform/ podium, grandstand |  | [Link](<https://en.wiktionary.org/wiki/tribune#French>) |
+| tromperie |  | la tromperie |  | les tromperies | deception |  | [Link](<https://en.wiktionary.org/wiki/tromperie#French>) |
 | undercut | l'undercut |  | les undercuts |  | undercut strategy |  | [Link](<https://en.wiktionary.org/wiki/undercut#French>) |
 | voie des stands |  | la voie des stands |  | les voies des stands | pitlane |  | [Link](<https://en.wiktionary.org/wiki/voie des stands#French>) |
 | volatilité |  | la volatilité |  | les volatilités | volatility |  | [Link](<https://en.wiktionary.org/wiki/volatilité#French>) |
@@ -198,10 +215,13 @@
 | doubler | doubler | doublé | doublant | To overtake, to double |  | [Link](<https://en.wiktionary.org/wiki/doubler#French>) |
 | égorger | égorger | égorgé | égorgeant | to slit the throat of |  | [Link](<https://en.wiktionary.org/wiki/égorger#French>) |
 | emparer | emparer | emparé | emparant | (reflexive) to seize/ get hold of (+ de) |  | [Link](<https://en.wiktionary.org/wiki/emparer#French>) |
+| emprunter | emprunter | emprunté | empruntant | to borrow |  | [Link](<https://en.wiktionary.org/wiki/emprunter#French>) |
 | enliser | enliser | enlisé | enlisant | to get something stuck in mud/ sand |  | [Link](<https://en.wiktionary.org/wiki/enliser#French>) |
 | épargner | épargner | épargné | épargnant | to save (time/ money) |  | [Link](<https://en.wiktionary.org/wiki/épargner#French>) |
+| faillir | faillir | failli | faillant | to almost do something |  | [Link](<https://en.wiktionary.org/wiki/faillir#French>) |
 | franchir | franchir | franchi | franchissant | to cross (a line), to pass (an obstacle), to cover (a distance) |  | [Link](<https://en.wiktionary.org/wiki/franchir#French>) |
 | gêner | gêner | gêné | gênant | to bother/ annoy/ irritate, to embarrass, (reflexive) to be bothered |  | [Link](<https://en.wiktionary.org/wiki/gêner#French>) |
+| générer | générer | généré | générant | to generate |  | [Link](<https://en.wiktionary.org/wiki/générer#French>) |
 | halluciner | halluciner | halluciné | hallucinant | to hallucinate, (slang) to be flabbergasted |  | [Link](<https://en.wiktionary.org/wiki/halluciner#French>) |
 | kiffer | kiffer | kiffé | kiffant | (slang) to love/ really enjoy |  | [Link](<https://en.wiktionary.org/wiki/kiffer#French>) |
 | marquer | marquer | marqué | marquant | to mark, (sports) to score |  | [Link](<https://en.wiktionary.org/wiki/marquer#French>) |
@@ -209,11 +229,14 @@
 | miser | miser | misé | misant | to place a bet |  | [Link](<https://en.wiktionary.org/wiki/miser#French>) |
 | parvenir | parvenir | parvenu | parvenant | to succeed (à + infinitif), to reach (à) |  | [Link](<https://en.wiktionary.org/wiki/parvenir#French>) |
 | patiner | patiner | patiné | patinant | to ice skate, (motorsport) to spin wheels without going anywhere |  | [Link](<https://en.wiktionary.org/wiki/patiner#French>) |
+| peser | peser | pesé | pesant | to weigh, to burden |  | [Link](<https://en.wiktionary.org/wiki/peser#French>) |
 | piquer | piquer | piqué | piquant | (slang) to steal |  | [Link](<https://en.wiktionary.org/wiki/piquer#French>) |
 | planter | planter | planté | plantant | to plant, to drive in (a nail), (reflexive, slang) to fail |  | [Link](<https://en.wiktionary.org/wiki/planter#French>) |
 | plébisciter | plébisciter | plébiscité | plébiscitant | to approve overwhelmingly |  | [Link](<https://en.wiktionary.org/wiki/plébisciter#French>) |
 | pointer | pointer | pointé | pointant | to point at, (reflexive) (slang) to show up |  | [Link](<https://en.wiktionary.org/wiki/pointer#French>) |
 | qualifier | qualifier | qualifié | qualifiant | (reflexive) (sports) to qualify |  | [Link](<https://en.wiktionary.org/wiki/qualifier#French>) |
+| rivaliser | rivaliser | rivalisé | rivalisant | to compete |  | [Link](<https://en.wiktionary.org/wiki/rivaliser#French>) |
+| souffler | souffler | soufflé | soufflant | to blow |  | [Link](<https://en.wiktionary.org/wiki/souffler#French>) |
 | stocker | stocker | stocké | stockant | to store/ stock up |  | [Link](<https://en.wiktionary.org/wiki/stocker#French>) |
 | tchatcher | tchatcher | tchatché | tchatchant | (slang) to chat |  | [Link](<https://en.wiktionary.org/wiki/tchatcher#French>) |
 | tricher | tricher | triché | trichant | to cheat |  | [Link](<https://en.wiktionary.org/wiki/tricher#French>) |
